@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>4주차 실습 2 · 202378008 채수혁</title>
+  <style>
+    body { font-family: "Malgun Gothic", sans-serif; margin: 0; background: #f7fbfe; color: #1d3557; }
+    main { max-width: 760px; margin: 40px auto; padding: 0 20px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; table-layout: fixed; }
+    caption { font-size: 22px; font-weight: bold; padding-bottom: 12px; }
+    th, td { border: 1px solid #c9dcea; padding: 12px 8px; text-align: center; }
+    thead th { background: #cfe8f7; }
+    tbody th { background: #ece2c6; color: #5c4b2e; white-space: nowrap; }
+    td.on { background: #eaf4fb; font-weight: bold; }
+    td small { display: block; font-weight: normal; font-size: 12px; color: #2a6f97; margin-top: 2px; }
+    footer { background: #ece2c6; color: #5c4b2e; text-align: center; padding: 14px; font-size: 14px; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <!--
+  실습 2 · 기본
+  문제: 이번 학기 시간표를 표로 만드세요. caption으로 표 제목을 달고, 요일 머리글에는 scope="col"을, 교시 머리글에는 scope="row"를 쓰세요.
+  -->
+  <main>
+    <table>
+      <!-- caption은 table 안 첫 줄 -->
+      <caption>2026학년도 2학기 채수혁 시간표</caption>
+      <!-- 시간(가로줄 머리글) → scope="row" / 여러 칸 수업은 rowspan으로 합침 -->
+      <thead>
+        <tr>
+          <!-- 요일(세로줄 머리글) → scope="col" -->
+          <th scope="col">시간</th>
+          <th scope="col">월</th>
+          <th scope="col">화</th>
+          <th scope="col">수</th>
+          <th scope="col">목</th>
+          <th scope="col">금</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">9:30~10:45</th>
+          <td></td><td></td><td class="on">데이터베이스<small>18308</small></td><td></td><td></td>
+        </tr>
+        <tr>
+          <th scope="row">11:00~12:15</th>
+          <td class="on">데이터베이스<small>18308</small></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+          <th scope="row">13:00~14:15</th>
+          <td class="on">논리회로<small>18417</small></td><td></td><td class="on">논리회로<small>18417</small></td><td class="on" rowspan="2">운영체제<small>18521</small></td><td></td>
+        </tr>
+        <tr>
+          <th scope="row">14:30~15:45</th>
+          <td class="on">XR콘텐츠응용<small>18422</small></td><td></td><td class="on">XR콘텐츠응용<small>18422</small></td><td></td>
+        </tr>
+        <tr>
+          <th scope="row">16:00~17:15</th>
+          <td class="on">채플<small>채플실 · 16:00~16:50</small></td><td></td><td class="on">감성컴퓨팅<small>18314</small></td><td class="on" rowspan="2">웹프로그래밍<small>18312</small></td><td></td>
+        </tr>
+        <tr>
+          <th scope="row">17:30~18:45</th>
+          <td class="on">감성컴퓨팅<small>18314</small></td><td></td><td></td><td></td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+  <footer>&copy; 202378008 채수혁 · 소프트웨어학과</footer>
+</body>
+</html>
